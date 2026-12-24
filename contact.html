@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malek Ghamgui - Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Mon Portfolio</h1>
+        <p>Malek Ghamgui</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="experiences.html">Expériences</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Introduction -->
+
+        <section class="intro-contact">
+
+            <h2>Entrons en contact</h2>
+
+            <p>
+                Une question, une opportunité professionnelle
+                ou un projet ? N'hésitez pas à me contacter.
+                Je serai ravie d'échanger avec vous.
+            </p>
+
+        </section>
+
+        <div class="conteneur-contact">
+
+            <!-- Mes coordonnées -->
+
+            <section class="coordonnees">
+
+                <h2>Mes coordonnées</h2>
+
+                <div class="info-contact">
+
+                    <img src="images/logos/user.svg" alt="">
+
+                    <div>
+                        <h3>Nom et prénom</h3>
+                        <p>Malek Ghamgui</p>
+                    </div>
+
+                </div>
+
+                <div class="info-contact">
+
+                    <img src="images/logos/mail.svg" alt="">
+
+                    <div>
+                        <h3>Adresse email</h3>
+
+                        <a href="mailto:malekghamgui270@gmail.com">
+                            malekghamgui270@gmail.com
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="info-contact">
+
+                    <img src="images/logos/phone.svg" alt="">
+
+                    <div>
+                        <h3>Téléphone</h3>
+
+                        <a href="tel:+21655248527">
+                            +216 55 248 527
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="info-contact">
+
+                    <img src="images/logos/map-pin.svg" alt="">
+
+                    <div>
+                        <h3>Localisation</h3>
+                        <p>Sfax, Tunisie</p>
+                    </div>
+
+                </div>
+
+                <div class="info-contact">
+
+                    <img src="images/logos/linkedin.svg" alt="">
+
+                    <div>
+                        <h3>LinkedIn</h3>
+
+                        <a href="https://www.linkedin.com/in/malek-ghamgui-1897b2450/" target="_blank"
+                            rel="noopener noreferrer">
+                            Malek Ghamgui
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="info-contact">
+
+                    <img src="images/logos/github1.svg" alt="">
+
+                    <div>
+                        <h3>GitHub</h3>
+
+                        <a href="https://github.com/malek12650" target="_blank" rel="noopener noreferrer">
+                            malek12650
+                        </a>
+                    </div>
+
+                </div>
+
+                <p class="phrase-contact">
+                    Au plaisir d'échanger avec vous !
+                </p>
+
+            </section>
+
+            <!-- Formulaire de contact -->
+
+            <section class="formulaire-contact">
+
+                <h2>Envoyez-moi un message</h2>
+
+                <p>
+                    Remplissez le formulaire ci-dessous
+                    pour me contacter.
+                </p>
+
+                <form id="formContact" onsubmit="envoyerMessage(); return false;">
+
+                    <div class="champ-contact">
+
+                        <label for="nom">
+                            Nom et prénom *
+                        </label>
+
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom complet" required>
+
+                    </div>
+
+                    <div class="champ-contact">
+
+                        <label for="email">
+                            Adresse email *
+                        </label>
+
+                        <input type="email" id="email" name="email" placeholder="Votre adresse email" required>
+
+                    </div>
+
+                    <div class="champ-contact">
+
+                        <label for="objet">
+                            Objet *
+                        </label>
+
+                        <input type="text" id="objet" name="objet" placeholder="Objet du message" required>
+
+                    </div>
+
+                    <div class="champ-contact">
+
+                        <label for="message">
+                            Message *
+                        </label>
+
+                        <textarea id="message" name="message" rows="6" placeholder="Écrivez votre message..."
+                            required></textarea>
+
+                    </div>
+
+                    <p class="champs-obligatoires">
+                        * Tous les champs sont obligatoires.
+                    </p>
+
+                    <div class="boutons-contact">
+
+                        <button type="submit" class="envoyer-contact">
+                            Envoyer le message
+                        </button>
+
+                        <button type="reset" class="annuler-contact" onclick="effacerConfirmation()">
+                            Réinitialiser
+                        </button>
+
+                    </div>
+
+                    <p id="confirmationContact" aria-live="polite"></p>
+
+                </form>
+
+            </section>
+
+        </div>
+
+        <!-- Section finale -->
+
+        <section class="disponibilite-contact">
+
+            <h2>Construisons ensemble de nouveaux projets</h2>
+
+            <p>
+                Passionnée par les nouvelles technologies,
+                je suis ouverte aux opportunités de collaboration,
+                aux échanges professionnels et aux projets innovants.
+            </p>
+
+            <a href="projets.html" class="bouton">
+                Découvrir mes projets
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Malek Ghamgui</p>
+        <p>Tous droits réservés.</p>
+    </footer>
+
+   <script src="js/contact.js"></script>
+
+</body>
+
+</html>

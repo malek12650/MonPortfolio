@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malek Ghamgui - Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Mon Portfolio</h1>
+        <p>Malek Ghamgui</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="experiences.html">Expériences</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quiz.html" class="active">Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Introduction -->
+
+        <section class="intro-quiz">
+
+            <span class="drapeau-quiz">🇹🇳</span>
+
+            <h2>Connais-tu vraiment la Tunisie ?</h2>
+
+            <p>
+                Testez vos connaissances sur la culture,
+                la géographie, l'histoire et les traditions
+                de notre beau pays.
+            </p>
+
+            <div class="infos-quiz">
+
+                <span>10 questions</span>
+                <span>1 point par réponse</span>
+                <span>Score sur 10</span>
+
+            </div>
+
+        </section>
+
+        <!-- Formulaire du quiz -->
+
+        <section class="section-quiz">
+
+            <h2>À vous de jouer !</h2>
+
+            <p class="consigne-quiz">
+                Sélectionnez une seule réponse par question,
+                puis validez vos réponses.
+            </p>
+
+            <form id="formQuiz"
+                  onsubmit="corrigerQuiz(); return false;">
+
+                <!-- Question 1 -->
+
+                <fieldset class="question">
+
+                    <legend>Question 01</legend>
+
+                    <h3>Quelle est la capitale de la Tunisie ?</h3>
+
+                    <label>
+                        <input type="radio" name="q1" value="Sfax" required>
+                        Sfax
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="Tunis">
+                        Tunis
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="Sousse">
+                        Sousse
+                    </label>
+
+                </fieldset>
+
+                <!-- Question 2 -->
+
+                <fieldset class="question">
+
+                    <legend>Question 02</legend>
+
+                    <h3>Quelle est la monnaie tunisienne ?</h3>
+
+                    <label>
+                        <input type="radio" name="q2" value="Dinar" required>
+                        Dinar
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="Euro">
+                        Euro
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="Dirham">
+                        Dirham
+                    </label>
+
+                </fieldset>
+
+                <!-- Question 3 -->
+
+                <fieldset class="question">
+
+                    <legend>Question 03</legend>
+
+                    <h3>
+                        Dans quelle ville se trouve le célèbre
+                        amphithéâtre romain ?
+                    </h3>
+
+                    <label>
+                        <input type="radio" name="q3" value="Bizerte" required>
+                        Bizerte
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="Nabeul">
+                        Nabeul
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="El Jem">
+                        El Jem
+                    </label>
+
+                </fieldset>
+
+                <!-- Question 4 -->
+
+                <fieldset class="question">
+
+                    <legend>Question 04</legend>
+
+                    <h3>
+                        Quelles sont les couleurs du drapeau tunisien ?
+                    </h3>
+
+                    <label>
+                        <input type="radio" name="q4" value="Vert et blanc" required>
+                        Vert et blanc
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q4" value="Rouge et blanc">
+                        Rouge et blanc
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q4" value="Rouge et noir">
+                        Rouge et noir
+                    </label>
+
+                </fieldset>
+
+                <!-- Question 5 -->
+
+                <fieldset class="question">
+
+                    <legend>Question 05</legend>
+
+                    <h3>Quelle mer borde la Tunisie ?</h3>
+
+                    <label>
+                        <input type="radio" name="q5" value="Méditerranée" required>
+                        Méditerranée
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q5" value="Mer Rouge">
+                        Mer Rouge
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q5" value="Mer Noire">
+                        Mer Noire
+                    </label>
+
+                </fieldset>
+
+                <!-- Question 6 -->
+
+                <fieldset class="question">
+
+                    <legend>Question 06</legend>
+
+                    <h3>
+                        Quel village est célèbre pour ses
+                        maisons bleues et blanches ?
+                    </h3>
+
+                    <label>
+                        <input type="radio" name="q6" value="Douz" required>
+                        Douz
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q6" value="Tabarka">
+                        Tabarka
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q6" value="Sidi Bou Saïd">
+                        Sidi Bou Saïd
+                    </label>
+
+                </fieldset>
+
+                <!-- Question 7 -->
+
+                <fieldset class="question">
+
+                    <legend>Question 07</legend>
+
+                    <h3>
+                        Quel plat traditionnel est préparé
+                        à base de semoule ?
+                    </h3>
+
+                    <label>
+                        <input type="radio" name="q7" value="Brik" required>
+                        Brik
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q7" value="Couscous">
+                        Couscous
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q7" value="Lablabi">
+                        Lablabi
+                    </label>
+
+                </fieldset>
+
+                <!-- Question 8 -->
+
+                <fieldset class="question">
+
+                    <legend>Question 08</legend>
+
+                    <h3>
+                        En quelle année la Tunisie a-t-elle
+                        obtenu son indépendance ?
+                    </h3>
+
+                    <label>
+                        <input type="radio" name="q8" value="1956" required>
+                        1956
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q8" value="1960">
+                        1960
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q8" value="1963">
+                        1963
+                    </label>
+
+                </fieldset>
+
+                <!-- Question 9 -->
+
+                <fieldset class="question">
+
+                    <legend>Question 09</legend>
+
+                    <h3>
+                        Quelle ville abrite la grande
+                        mosquée Okba Ibn Nafi ?
+                    </h3>
+
+                    <label>
+                        <input type="radio" name="q9" value="Monastir" required>
+                        Monastir
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q9" value="Mahdia">
+                        Mahdia
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q9" value="Kairouan">
+                        Kairouan
+                    </label>
+
+                </fieldset>
+
+                <!-- Question 10 -->
+
+                <fieldset class="question">
+
+                    <legend>Question 10</legend>
+
+                    <h3>
+                        Quelle île tunisienne est surnommée
+                        l'île des rêves ?
+                    </h3>
+
+                    <label>
+                        <input type="radio" name="q10" value="Kerkennah" required>
+                        Kerkennah
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q10" value="Djerba">
+                        Djerba
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q10" value="Zembra">
+                        Zembra
+                    </label>
+
+                </fieldset>
+
+                <!-- Boutons -->
+
+                <div class="boutons-quiz">
+
+                    <button type="submit" class="valider-quiz">
+                        Valider mes réponses
+                    </button>
+
+                    <button type="reset"
+                            class="recommencer-quiz"
+                            onclick="recommencerQuiz()">
+                        Recommencer
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- Résultat généré par JavaScript -->
+
+        <section id="resultatQuiz" aria-live="polite"></section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Malek Ghamgui</p>
+        <p>Tous droits réservés.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
