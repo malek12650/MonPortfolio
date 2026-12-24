@@ -1,0 +1,2189 @@
+
+/* =========================
+   Style général
+   ========================= */
+
+body {
+    margin: 0;
+    background-color: #F7F1E8;
+    color: #302727;
+    font-family: Arial, sans-serif;
+}
+
+/* =========================
+   En-tête
+   ========================= */
+
+header {
+    background-color: #722F37;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 35px;
+}
+
+header p {
+    color: #E8D8C8;
+    margin-bottom: 0;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   Menu de navigation
+   ========================= */
+
+nav {
+    background-color: #4A1925;
+    text-align: center;
+    padding: 15px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #E8C99C;
+}
+
+nav a.active {
+    color: #E8C99C;
+    font-weight: bold;
+}
+
+/* =========================
+   Contenu principal
+   ========================= */
+
+main {
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* =========================
+   Présentation personnelle
+   ========================= */
+
+.presentation {
+    background-color: #FFFCF8;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #E8D8C8;
+    box-shadow: 0 4px 12px #E8D8C8;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.description {
+    width: 60%;
+}
+
+.bienvenue {
+    color: #8C704A;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.description h2 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.description h3 {
+    color: #722F37;
+    font-size: 20px;
+}
+
+.description p {
+    line-height: 1.8;
+}
+
+/* =========================
+   Photo personnelle
+   ========================= */
+
+.photo-profil {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #B89565;
+}
+
+/* =========================
+   Boutons
+   ========================= */
+
+.bouton {
+    display: inline-block;
+    background-color: #722F37;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 6px;
+}
+
+.bouton:hover {
+    background-color: #4A1925;
+}
+
+/* =========================
+   Réseaux sociaux
+   ========================= */
+
+.reseaux-sociaux {
+    margin-top: 20px;
+}
+
+.reseaux-sociaux a {
+    color: #722F37;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.reseaux-sociaux a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   Section découverte
+   ========================= */
+
+.decouverte {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.decouverte h2 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* Disposition des cartes */
+
+.cartes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Style des cartes */
+
+.carte {
+    background-color: #FFFCF8;
+    width: 250px;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #E8D8C8;
+    box-shadow: 0 4px 8px #E8D8C8;
+}
+
+.carte h3 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 22px;
+}
+
+.carte p {
+    line-height: 1.6;
+}
+
+.carte a {
+    color: #722F37;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.carte:hover {
+    background-color: #E8D8C8;
+}
+
+.carte a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   Pied de page
+   ========================= */
+
+footer {
+    background-color: #4A1925;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 14px;
+}
+
+/* =========================
+   Adaptation aux téléphones
+   ========================= */
+
+@media screen and (max-width: 768px) {
+
+    main {
+        padding: 15px;
+    }
+
+    .presentation {
+        padding: 20px;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .description {
+        width: 100%;
+    }
+
+    .description h2 {
+        font-size: 28px;
+    }
+
+    .photo-profil {
+        width: 200px;
+        height: 200px;
+    }
+
+}
+
+/* =========================
+   Titres des pages
+   ========================= */
+
+.titre-page {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    text-align: center;
+}
+
+.intro-page {
+    color: #78665D;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* =========================
+   Parcours académique
+   ========================= */
+
+.chronologie {
+    max-width: 850px;
+    margin: auto;
+    border-left: 3px solid #B89565;
+    padding-left: 30px;
+}
+
+.formation {
+    background-color: #FFFCF8;
+    border: 1px solid #E8D8C8;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 8px #E8D8C8;
+}
+
+.periode {
+    color: #8C704A;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.formation h3 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+.formation h4 {
+    color: #302727;
+    font-size: 17px;
+}
+
+.formation p {
+    line-height: 1.7;
+}
+
+.mention {
+    display: inline-block;
+    background-color: #E8D8C8;
+    color: #722F37;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+/* Effet au passage de la souris */
+
+.formation:hover {
+    border-color: #B89565;
+}
+
+/* =========================
+   Page compétences
+   ========================= */
+
+/* Introduction */
+
+.intro-competences {
+    background-color: #722F37;
+    color: #FFFCF8;
+    text-align: center;
+    padding: 40px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+}
+
+.intro-competences h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-top: 0;
+}
+
+.intro-competences p {
+    line-height: 1.7;
+    color: #E8D8C8;
+}
+
+/* Statistiques */
+
+.statistiques {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 25px;
+}
+
+.statistiques h3 {
+    color: #E8C99C;
+    font-size: 40px;
+    margin: 0;
+}
+
+.statistiques p {
+    margin: 5px;
+}
+
+/* Disposition des catégories */
+
+.liste-competences {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Carte de catégorie */
+
+.categorie {
+    background-color: #722F37;
+    color: white;
+    width: 43%;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #E8D8C8;
+}
+
+.categorie h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin-top: 0;
+    border-bottom: 2px solid #B89565;
+    padding-bottom: 15px;
+}
+
+/* Disposition des technologies */
+
+.technologies {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* Petite carte de technologie */
+
+.technologie {
+    background-color: #FFFCF8;
+    color: #302727;
+    width: 95px;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.technologie img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.technologie p {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.technologie:hover {
+    background-color: #E8D8C8;
+}
+
+/* Adaptation aux téléphones */
+
+@media screen and (max-width: 768px) {
+
+    .categorie {
+        width: 100%;
+    }
+
+    .intro-competences {
+        padding: 20px;
+    }
+
+    .intro-competences h2 {
+        font-size: 28px;
+    }
+
+    .statistiques {
+        gap: 30px;
+    }
+
+}
+
+/* =========================
+   Page expériences
+   ========================= */
+
+.liste-experiences {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Carte de stage */
+
+.experience {
+    background-color: #FFFCF8;
+    border: 1px solid #E8D8C8;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px #E8D8C8;
+}
+
+/* Partie bordeaux */
+
+.experience-entete {
+    background-color: #722F37;
+    color: white;
+    padding: 20px 30px;
+    border-bottom: 3px solid #B89565;
+}
+
+.experience-entete h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin: 0;
+}
+
+/* Contenu du stage */
+
+.experience-contenu {
+    padding: 30px;
+}
+
+.experience-contenu h4 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 26px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.experience-contenu h5 {
+    color: #722F37;
+    font-size: 18px;
+    margin-bottom: 10px;
+    margin-top: 25px;
+}
+
+.experience-contenu p {
+    line-height: 1.8;
+}
+
+.experience-contenu li {
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+/* Technologies utilisées */
+
+.outils-stage {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.outils-stage span {
+    background-color: #E8D8C8;
+    color: #722F37;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.outils-stage span:hover {
+    background-color: #722F37;
+    color: white;
+}
+
+/* =========================
+   Page certifications
+   ========================= */
+
+.galerie-certificats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Carte du certificat */
+
+.certificat {
+    background-color: #722F37;
+    color: white;
+    width: 30%;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    border: 2px solid #B89565;
+    box-shadow: 0 4px 10px #E8D8C8;
+    transition: 0.3s;
+}
+
+/* Effet au survol */
+
+.certificat:hover {
+    transform: translateY(-8px);
+    background-color: #4A1925;
+}
+
+/* Image du certificat */
+
+.certificat img {
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Informations */
+
+.certificat-contenu {
+    padding: 15px 5px;
+}
+
+.certificat-contenu h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    line-height: 1.5;
+    min-height: 95px;
+}
+
+.certificat-contenu p {
+    color: #E8D8C8;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.certificat-contenu .organisme {
+    color: #E8C99C;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Domaine du certificat */
+
+.domaine-certificat {
+    display: inline-block;
+    background-color: #E8D8C8;
+    color: #722F37;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Bouton de vérification */
+
+.bouton-certificat {
+    display: block;
+    background-color: #E8D8C8;
+    color: #722F37;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 6px;
+}
+
+.bouton-certificat:hover {
+    background-color: #B89565;
+    color: #4A1925;
+}
+
+/* Section apprentissage */
+
+.apprentissage {
+    background-color: #FFFCF8;
+    border-left: 5px solid #722F37;
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+.apprentissage h2 {
+    color: #722F37;
+    font-family: Georgia, serif;
+}
+
+.apprentissage p {
+    line-height: 1.8;
+    color: #302727;
+}
+
+/* Adaptation aux téléphones */
+
+@media screen and (max-width: 768px) {
+
+    .certificat {
+        width: 100%;
+    }
+
+    .certificat-contenu h3 {
+        min-height: 0;
+    }
+
+}
+
+/* ==================================
+   PAGE MATIERES ET PROJETS
+   ================================== */
+
+/* Titres des sections */
+
+.titre-projets {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.intro-projets {
+    color: #302727;
+    text-align: center;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* ==================================
+   MATIERES ETUDIEES
+   ================================== */
+
+.section-matieres {
+    margin-top: 40px;
+}
+
+.liste-matieres {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Carte des matières */
+
+.matiere {
+    background-color: #722F37;
+    color: white;
+    width: 48%;
+    box-sizing: border-box;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #B89565;
+    box-shadow: 0 4px 10px #E8D8C8;
+    transition: 0.3s;
+}
+
+.matiere h3 {
+    color: #E8C99C;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin-top: 0;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #B89565;
+}
+
+.matiere ul {
+    padding-left: 20px;
+}
+
+.matiere li {
+    line-height: 2;
+    margin-bottom: 5px;
+}
+
+.matiere:hover {
+    background-color: #4A1925;
+    transform: translateY(-5px);
+}
+
+/* ==================================
+   SECTION PROJETS
+   ================================== */
+
+.section-projets {
+    margin-top: 60px;
+}
+
+/* ==================================
+   PROJET PRINCIPAL : EASYVOYAGE
+   ================================== */
+
+.projet-principal {
+    background-color: #4A1925;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #B89565;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 12px #E8D8C8;
+}
+
+.etiquette-projet {
+    color: #E8C99C;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.projet-principal h3 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #E8C99C;
+    margin-bottom: 15px;
+}
+
+.projet-principal p {
+    line-height: 1.8;
+}
+
+.projet-principal h4 {
+    color: #E8C99C;
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.projet-principal li {
+    line-height: 1.8;
+    margin-bottom: 5px;
+}
+
+/* Galerie des captures EasyVoyage */
+
+.galerie-projet {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.galerie-projet figure {
+    width: 48%;
+    margin: 0;
+}
+
+.galerie-projet img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background-color: #FFFCF8;
+    border: 2px solid #B89565;
+    box-sizing: border-box;
+    border-radius: 8px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.galerie-projet img:hover {
+    transform: scale(1.03);
+}
+
+.galerie-projet figcaption {
+    color: #E8C99C;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* ==================================
+   AUTRES PROJETS : STIN ET TECHNOVA
+   ================================== */
+
+.autres-projets {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+/* Carte d'un projet */
+
+.projet {
+    background-color: #FFFCF8;
+    width: 48%;
+    box-sizing: border-box;
+    border: 2px solid #B89565;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px #E8D8C8;
+    transition: 0.3s;
+}
+
+.projet:hover {
+    transform: translateY(-5px);
+    border-color: #722F37;
+}
+
+/* Galerie STIN et TechNova */
+
+.galerie-ecommerce {
+    background-color: #722F37;
+    padding: 15px;
+}
+
+.galerie-ecommerce figure {
+    margin: 0 0 15px 0;
+}
+
+.galerie-ecommerce figure:last-child {
+    margin-bottom: 0;
+}
+
+.galerie-ecommerce img {
+    width: 100%;
+    height: auto;
+    border: 2px solid #B89565;
+    box-sizing: border-box;
+    border-radius: 6px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.galerie-ecommerce img:hover {
+    transform: scale(1.02);
+}
+
+.galerie-ecommerce figcaption {
+    color: #E8C99C;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* Contenu des cartes */
+
+.projet-contenu {
+    padding: 25px;
+}
+
+.projet-contenu h3 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.projet-contenu h4 {
+    color: #722F37;
+    font-size: 18px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.projet-contenu p {
+    color: #302727;
+    line-height: 1.8;
+}
+
+.projet-contenu ul {
+    padding-left: 20px;
+}
+
+.projet-contenu li {
+    color: #302727;
+    line-height: 1.8;
+    margin-bottom: 5px;
+}
+
+/* Type du projet */
+
+.type-projet {
+    display: inline-block;
+    background-color: #722F37;
+    color: #E8C99C;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+/* Technologies des projets */
+
+.section-projets .outils-stage {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.section-projets .outils-stage span {
+    background-color: #E8D8C8;
+    color: #722F37;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.section-projets .outils-stage span:hover {
+    background-color: #B89565;
+    color: #4A1925;
+}
+
+/* ==================================
+   RESPONSIVE DESIGN
+   ================================== */
+
+@media screen and (max-width: 768px) {
+
+    .titre-projets {
+        font-size: 26px;
+    }
+
+    .matiere {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .projet {
+        width: 100%;
+    }
+
+    .projet-principal {
+        padding: 15px;
+    }
+
+    .projet-principal h3 {
+        font-size: 28px;
+    }
+
+    .galerie-projet figure {
+        width: 100%;
+    }
+
+    .galerie-projet img {
+        height: auto;
+    }
+
+    .projet-contenu {
+        padding: 20px;
+    }
+
+    .projet-contenu h3 {
+        font-size: 24px;
+    }
+
+}
+
+
+/* ==================================
+   PAGE PASSIONS ET QUALITES
+   ================================== */
+
+/* Introduction */
+
+.intro-passions {
+    background-color: #4A1925;
+    color: white;
+    text-align: center;
+    padding: 45px 30px;
+    border-radius: 15px;
+    border: 2px solid #B89565;
+}
+
+.intro-passions h2 {
+    color: #E8C99C;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-top: 0;
+}
+
+.intro-passions p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Titres des sections */
+
+.titre-passions {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* ==================================
+   MES PASSIONS
+   ================================== */
+
+.section-passions {
+    margin-top: 45px;
+}
+
+.liste-passions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Carte passion */
+
+.passion {
+    background-color: #722F37;
+    color: white;
+    width: 48%;
+    box-sizing: border-box;
+    border-radius: 12px;
+    border: 2px solid #B89565;
+    overflow: hidden;
+    box-shadow: 0 4px 10px #E8D8C8;
+    transition: 0.3s;
+}
+
+.passion:hover {
+    transform: translateY(-6px);
+    background-color: #4A1925;
+}
+
+/* Images des passions */
+
+.passion img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 3px solid #B89565;
+}
+
+/* Description des passions */
+
+.passion-contenu {
+    padding: 25px;
+}
+
+.passion-contenu h3 {
+    color: #E8C99C;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-top: 0;
+}
+
+.passion-contenu p {
+    color: #F7F1E8;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* ==================================
+   MES QUALITES PERSONNELLES
+   ================================== */
+
+.section-qualites {
+    margin-top: 60px;
+}
+
+.description-qualites {
+    text-align: center;
+    color: #302727;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.liste-qualites {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Carte qualité */
+
+.qualite {
+    background-color: #FFFCF8;
+    width: 30%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 30px 20px;
+    border: 1px solid #B89565;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #E8D8C8;
+    transition: 0.3s;
+}
+
+/* Icônes */
+
+.qualite img {
+    width: 50px;
+    height: 50px;
+    padding: 15px;
+    background-color: #E8D8C8;
+    border-radius: 50%;
+    object-fit: contain;
+}
+
+.qualite h3 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 22px;
+}
+
+.qualite p {
+    color: #302727;
+    line-height: 1.7;
+}
+
+/* Effet au survol */
+
+.qualite:hover {
+    background-color: #722F37;
+    transform: translateY(-5px);
+}
+
+.qualite:hover h3 {
+    color: #E8C99C;
+}
+
+.qualite:hover p {
+    color: white;
+}
+
+/* ==================================
+   MON AMBITION
+   ================================== */
+
+.ambition {
+    background-color: #4A1925;
+    color: white;
+    text-align: center;
+    border: 2px solid #B89565;
+    border-radius: 15px;
+    padding: 40px 30px;
+    margin-top: 50px;
+}
+
+.ambition h2 {
+    color: #E8C99C;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.ambition p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.bouton-ambition {
+    display: inline-block;
+    background-color: #E8D8C8;
+    color: #722F37;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 6px;
+    margin-top: 25px;
+}
+
+.bouton-ambition:hover {
+    background-color: #B89565;
+    color: #4A1925;
+}
+
+/* ==================================
+   RESPONSIVE DESIGN
+   ================================== */
+
+@media screen and (max-width: 768px) {
+
+    .intro-passions {
+        padding: 25px 15px;
+    }
+
+    .intro-passions h2 {
+        font-size: 28px;
+    }
+
+    .titre-passions {
+        font-size: 26px;
+    }
+
+    .passion {
+        width: 100%;
+    }
+
+    .passion img {
+        height: 220px;
+    }
+
+    .qualite {
+        width: 100%;
+    }
+
+    .ambition {
+        padding: 25px 15px;
+    }
+
+}
+
+
+/* ==================================
+   PAGE QUIZ
+   ================================== */
+
+/* Introduction */
+
+.intro-quiz {
+    background-color: #4A1925;
+    color: white;
+    text-align: center;
+    padding: 45px 30px;
+    border-radius: 15px;
+    border: 2px solid #B89565;
+}
+
+.drapeau-quiz {
+    font-size: 60px;
+}
+
+.intro-quiz h2 {
+    color: #E8C99C;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.intro-quiz p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Informations du quiz */
+
+.infos-quiz {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.infos-quiz span {
+    background-color: #722F37;
+    color: #E8C99C;
+    border: 1px solid #B89565;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+/* ==================================
+   FORMULAIRE
+   ================================== */
+
+.section-quiz {
+    max-width: 850px;
+    margin: 45px auto;
+}
+
+.section-quiz h2 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    text-align: center;
+}
+
+.consigne-quiz {
+    text-align: center;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* Carte de chaque question */
+
+.question {
+    background-color: #FFFCF8;
+    border: 1px solid #B89565;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 0 0 30px;
+    min-width: 0;
+    box-shadow: 0 4px 10px #E8D8C8;
+}
+
+/* Numéro de question */
+
+.question legend {
+    background-color: #722F37;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+/* Texte de la question */
+
+.question h3 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    line-height: 1.5;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+/* Réponses */
+
+.question label {
+    display: block;
+    background-color: #F7F1E8;
+    color: #302727;
+    border: 1px solid #E8D8C8;
+    border-radius: 6px;
+    padding: 14px;
+    margin: 10px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.question label:hover {
+    background-color: #E8D8C8;
+    border-color: #B89565;
+}
+
+.question input[type="radio"] {
+    accent-color: #722F37;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* ==================================
+   BOUTONS
+   ================================== */
+
+.boutons-quiz {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.valider-quiz,
+.recommencer-quiz {
+    font-size: 16px;
+    font-weight: bold;
+    padding: 15px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.valider-quiz {
+    background-color: #722F37;
+    color: white;
+    border: 2px solid #722F37;
+}
+
+.valider-quiz:hover {
+    background-color: #4A1925;
+}
+
+.recommencer-quiz {
+    background-color: #F7F1E8;
+    color: #722F37;
+    border: 2px solid #722F37;
+}
+
+.recommencer-quiz:hover {
+    background-color: #E8D8C8;
+}
+
+/* ==================================
+   RESULTAT
+   ================================== */
+
+#resultatQuiz {
+    display: none;
+    max-width: 850px;
+    margin: 40px auto;
+    background-color: #4A1925;
+    color: white;
+    padding: 35px;
+    box-sizing: border-box;
+    border: 2px solid #B89565;
+    border-radius: 15px;
+}
+
+#resultatQuiz h2 {
+    color: #E8C99C;
+    font-family: Georgia, serif;
+    text-align: center;
+    font-size: 30px;
+}
+
+.score-quiz {
+    color: #E8C99C;
+    font-size: 55px;
+    font-weight: bold;
+    text-align: center;
+    margin: 15px 0;
+}
+
+.message-quiz {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Liste des corrections */
+
+.correction-quiz {
+    background-color: #FFFCF8;
+    color: #302727;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.correction-quiz h3 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+.correction-quiz ol {
+    padding-left: 25px;
+}
+
+.correction-quiz li {
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    line-height: 1.7;
+}
+
+/* Bonne réponse */
+
+.bonne-reponse {
+    background-color: #E2F3E7;
+    color: #216B36;
+    border-left: 4px solid #216B36;
+}
+
+/* Mauvaise réponse */
+
+.mauvaise-reponse {
+    background-color: #FCE4E4;
+    color: #A52525;
+    border-left: 4px solid #A52525;
+}
+
+/* ==================================
+   RESPONSIVE DESIGN
+   ================================== */
+
+@media screen and (max-width: 768px) {
+
+    .intro-quiz {
+        padding: 25px 15px;
+    }
+
+    .intro-quiz h2 {
+        font-size: 27px;
+    }
+
+    .question {
+        padding: 15px;
+    }
+
+    .question h3 {
+        font-size: 19px;
+    }
+
+    .valider-quiz,
+    .recommencer-quiz {
+        width: 100%;
+    }
+
+    #resultatQuiz {
+        padding: 20px 15px;
+    }
+
+    .correction-quiz {
+        padding: 15px;
+    }
+
+}
+
+
+/* ==================================
+   PAGE CONTACT
+   ================================== */
+
+/* Introduction */
+
+.intro-contact {
+    background-color: #4A1925;
+    color: white;
+    text-align: center;
+    padding: 45px 30px;
+    border: 2px solid #B89565;
+    border-radius: 15px;
+}
+
+.intro-contact h2 {
+    color: #E8C99C;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-top: 0;
+}
+
+.intro-contact p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* ==================================
+   CONTENEUR PRINCIPAL
+   ================================== */
+
+.conteneur-contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* ==================================
+   COORDONNEES
+   ================================== */
+
+.coordonnees {
+    background-color: #722F37;
+    color: white;
+    width: 40%;
+    box-sizing: border-box;
+    padding: 30px;
+    border: 2px solid #B89565;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #E8D8C8;
+}
+
+.coordonnees h2 {
+    color: #E8C99C;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-top: 0;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #B89565;
+}
+
+/* Chaque coordonnée */
+
+.info-contact {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.info-contact div {
+    min-width: 0;
+}
+
+/* Icônes */
+
+.info-contact img {
+    width: 28px;
+    height: 28px;
+    padding: 12px;
+    background-color: #E8D8C8;
+    border-radius: 50%;
+    object-fit: contain;
+}
+
+.info-contact h3 {
+    color: #E8C99C;
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+.info-contact p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.info-contact a {
+    color: white;
+    text-decoration: none;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.info-contact a:hover {
+    color: #E8C99C;
+    text-decoration: underline;
+}
+
+.phrase-contact {
+    border-top: 1px solid #B89565;
+    padding-top: 25px;
+    text-align: center;
+    color: #E8C99C;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+/* ==================================
+   FORMULAIRE DE CONTACT
+   ================================== */
+
+.formulaire-contact {
+    background-color: #FFFCF8;
+    width: 57%;
+    box-sizing: border-box;
+    padding: 30px;
+    border: 1px solid #B89565;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #E8D8C8;
+}
+
+.formulaire-contact h2 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-top: 0;
+}
+
+.formulaire-contact p {
+    line-height: 1.7;
+}
+
+.champ-contact {
+    margin-bottom: 20px;
+}
+
+.champ-contact label {
+    display: block;
+    color: #722F37;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Champs de saisie */
+
+.champ-contact input,
+.champ-contact textarea {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #F7F1E8;
+    color: #302727;
+    border: 1px solid #B89565;
+    border-radius: 6px;
+    padding: 13px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+/* Champ sélectionné */
+
+.champ-contact input:focus,
+.champ-contact textarea:focus {
+    outline: 2px solid #722F37;
+    background-color: white;
+}
+
+.champ-contact textarea {
+    resize: vertical;
+}
+
+.champs-obligatoires {
+    font-size: 13px;
+    color: #722F37;
+}
+
+/* ==================================
+   BOUTONS DU FORMULAIRE
+   ================================== */
+
+.boutons-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.envoyer-contact,
+.annuler-contact {
+    padding: 14px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.envoyer-contact {
+    background-color: #722F37;
+    color: white;
+    border: 2px solid #722F37;
+}
+
+.envoyer-contact:hover {
+    background-color: #4A1925;
+}
+
+.annuler-contact {
+    background-color: #F7F1E8;
+    color: #722F37;
+    border: 2px solid #722F37;
+}
+
+.annuler-contact:hover {
+    background-color: #E8D8C8;
+}
+
+/* Message de confirmation */
+
+#confirmationContact {
+    display: none;
+    background-color: #E8D8C8;
+    color: #722F37;
+    border-left: 4px solid #722F37;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 20px;
+    line-height: 1.7;
+}
+
+/* ==================================
+   SECTION FINALE
+   ================================== */
+
+.disponibilite-contact {
+    background-color: #4A1925;
+    color: white;
+    text-align: center;
+    padding: 40px 30px;
+    border: 2px solid #B89565;
+    border-radius: 15px;
+    margin-top: 40px;
+}
+
+.disponibilite-contact h2 {
+    color: #E8C99C;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-top: 0;
+}
+
+.disponibilite-contact p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+}
+
+.disponibilite-contact .bouton {
+    background-color: #E8D8C8;
+    color: #722F37;
+}
+
+.disponibilite-contact .bouton:hover {
+    background-color: #B89565;
+}
+
+/* ==================================
+   RESPONSIVE DESIGN
+   ================================== */
+
+@media screen and (max-width: 900px) {
+
+    .coordonnees,
+    .formulaire-contact {
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .intro-contact {
+        padding: 25px 15px;
+    }
+
+    .intro-contact h2 {
+        font-size: 28px;
+    }
+
+    .coordonnees,
+    .formulaire-contact {
+        padding: 20px;
+    }
+
+    .envoyer-contact,
+    .annuler-contact {
+        width: 100%;
+    }
+
+    .disponibilite-contact {
+        padding: 25px 15px;
+    }
+
+    .disponibilite-contact h2 {
+        font-size: 25px;
+    }
+
+}
+/* =========================================
+   PAGE TEMOIGNAGE
+========================================= */
+
+/* Introduction */
+
+.intro-temoignage {
+    background-color: #722F37;
+    color: white;
+    text-align: center;
+    padding: 45px 25px;
+    border-radius: 15px;
+    border-bottom: 5px solid #B89565;
+    margin-bottom: 35px;
+}
+
+.intro-temoignage h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 0 0 15px;
+}
+
+.intro-temoignage p {
+    color: #E8C99C;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* Présentation de l'IIT */
+
+.presentation-iit {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #FFFCF8;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #E8D8C8;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.photo-iit {
+    width: 48%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.description-iit {
+    flex: 1;
+}
+
+.etiquette-iit {
+    display: inline-block;
+    background-color: #E8D8C8;
+    color: #722F37;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.description-iit h2 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.description-iit h3 {
+    color: #4A1925;
+    font-size: 18px;
+}
+
+.description-iit p {
+    color: #302727;
+    line-height: 1.8;
+}
+
+
+/* Témoignage personnel */
+
+.temoignage-personnel {
+    margin-top: 45px;
+}
+
+.temoignage-personnel > h2,
+.section-avantages-iit > h2 {
+    text-align: center;
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.citation-iit {
+    background-color: #FFFCF8;
+    padding: 35px;
+    border-radius: 12px;
+    border-left: 6px solid #722F37;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.guillemet-iit {
+    display: block;
+    color: #B89565;
+    font-family: Georgia, serif;
+    font-size: 90px;
+    line-height: 0.8;
+}
+
+.citation-iit h3 {
+    color: #722F37;
+    font-family: Georgia, serif;
+    font-size: 26px;
+}
+
+.citation-iit > p {
+    color: #302727;
+    font-size: 16px;
+    line-height: 1.9;
+    font-style: italic;
+}
+
+
+/* Signature du témoignage */
+
+.signature-iit {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #E8D8C8;
+}
+
+.signature-iit h4 {
+    color: #722F37;
+    font-size: 18px;
+    margin: 0 0 8px;
+}
+
+.signature-iit p {
+    color: #302727;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* Les points positifs */
+
+.section-avantages-iit {
+    margin-top: 45px;
+}
+
+.liste-avantages-iit {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.avantage-iit {
+    flex: 1;
+    min-width: 220px;
+    background-color: #722F37;
+    color: #F7F1E8;
+    padding: 30px 25px;
+    text-align: center;
+    border-radius: 12px;
+    border-bottom: 4px solid #B89565;
+    transition: 0.3s;
+}
+
+.avantage-iit h3 {
+    color: #E8C99C;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-top: 0;
+}
+
+.avantage-iit p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.avantage-iit:hover {
+    background-color: #4A1925;
+    transform: translateY(-5px);
+}
+
+
+/* Conclusion */
+
+.conclusion-iit {
+    background-color: #4A1925;
+    color: #F7F1E8;
+    text-align: center;
+    padding: 40px 30px;
+    border-radius: 15px;
+    border: 2px solid #B89565;
+    margin-top: 45px;
+}
+
+.conclusion-iit h2 {
+    color: #E8C99C;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.conclusion-iit p {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+.bouton-iit {
+    display: inline-block;
+    background-color: #E8C99C;
+    color: #4A1925;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 13px 25px;
+    border-radius: 6px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.bouton-iit:hover {
+    background-color: #F7F1E8;
+}
+
+
+/* Responsive */
+
+@media screen and (max-width: 768px) {
+
+    .intro-temoignage h2 {
+        font-size: 28px;
+    }
+
+    .presentation-iit {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .photo-iit {
+        width: 100%;
+        height: 250px;
+    }
+
+    .description-iit {
+        text-align: center;
+    }
+
+    .description-iit h2 {
+        font-size: 25px;
+    }
+
+    .citation-iit {
+        padding: 25px;
+    }
+
+    .liste-avantages-iit {
+        flex-direction: column;
+    }
+
+    .avantage-iit {
+        min-width: 0;
+    }
+
+    .conclusion-iit h2 {
+        font-size: 25px;
+    }
+}
